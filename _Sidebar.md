@@ -1,2 +1,2 @@
 # nesto
-[Link Title](Home)
+[Title](title.md)
